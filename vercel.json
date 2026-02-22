@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "api/transcribe.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/transcribe", "destination": "/api/transcribe" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
